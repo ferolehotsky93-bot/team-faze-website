@@ -1,0 +1,241 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    min-height: 100vh;
+}
+
+body {
+    background: #ffffff;
+    border: 25px solid #000000;
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    color: #000000;
+
+    display: flex;
+    flex-direction: column;
+}
+
+
+header {
+    background: #111114;
+    border-bottom: 3px solid #E50914;
+    padding: 15px 0;
+}
+
+.nav {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.logo {
+    height: 48px;
+    transition: 0.2s;
+}
+
+.logo:hover {
+    transform: scale(1.05);
+}
+
+.nav a {
+    color: #f2f2f2;
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: bold;
+    padding: 6px 10px;
+    border-radius: 6px;
+    transition: 0.2s;
+    font-family: 'Orbitron', sans-serif;
+}
+
+.nav a:hover {
+    background: #E50914;
+    color: #ffffff;
+}
+
+
+.hero-section {
+    background: linear-gradient(135deg, #E50914 0%, #8A0A10 100%);
+    padding: 120px 0;
+    text-align: center;
+    border-bottom: 3px solid #000000;
+}
+
+.hero-content {
+    width: 90%;
+    max-width: 900px;
+    margin: auto;
+}
+
+.hero-section h1 {
+    font-size: 4rem;
+    font-weight: 900;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+    color: #ffffff;
+    font-family: 'Orbitron', sans-serif;
+}
+
+.hero-sub {
+    font-size: 1.15rem;
+    color: #f2f2f2;
+    max-width: 800px;
+    margin: auto;
+    line-height: 1.7;
+}
+
+.hero-btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 12px 28px;
+    background: #000000;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 8px;
+    border: 2px solid #ffffff;
+    transition: 0.2s;
+    font-family: 'Orbitron', sans-serif;
+}
+
+.hero-btn:hover {
+    background: #ffffff;
+    color: #000000;
+}
+
+
+.content {
+    width: 90%;
+    max-width: 1100px;
+    margin: 40px auto;
+    flex: 1;
+}
+
+.content h1 {
+    font-size: 2.4rem;
+    margin-bottom: 20px;
+    border-left: 6px solid #E50914;
+    padding-left: 12px;
+    color: #000000;
+    font-weight: 900;
+    text-transform: uppercase;
+    font-family: 'Orbitron', sans-serif;
+}
+
+.content h2, .content h3 {
+    font-family: 'Orbitron', sans-serif;
+}
+
+.content p {
+    margin-bottom: 12px;
+    color: #333333;
+    font-size: 1rem;
+}
+
+
+.roster-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.player {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    border: 2px solid #E50914;
+    text-align: center;
+    transition: 0.2s;
+}
+
+.player:hover {
+    transform: translateY(-4px);
+    background: #f9f9f9;
+}
+
+.player img {
+    border-radius: 50%;
+    margin-bottom: 12px;
+    border: 3px solid #E50914;
+}
+
+.player h3 {
+    font-size: 1.2rem;
+    margin-bottom: 5px;
+    color: #000000;
+    font-family: 'Orbitron', sans-serif;
+}
+
+.player p {
+    color: #333333;
+    font-size: 0.9rem;
+}
+
+
+.partners-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.partner {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    border: 2px solid #E50914;
+    text-align: center;
+    transition: 0.2s;
+}
+
+.partner:hover {
+    transform: translateY(-4px);
+    background: #f9f9f9;
+}
+
+.partner img {
+    height: 60px;
+    margin: auto;
+    margin-bottom: 10px;
+}
+
+
+footer {
+    margin-top: auto;
+    padding: 20px 0;
+    text-align: center;
+    color: #333333;
+    border-top: 3px solid #E50914;
+    background: #ffffff;
+    font-size: 0.9rem;
+}
+
+
+.hero-content,
+.content,
+.tournament,
+.player,
+.partner {
+    opacity: 0;
+    transform: translateY(25px);
+    transition: 0.8s ease;
+}
+
+
+@media (max-width: 600px) {
+    .hero-section h1 {
+        font-size: 2.8rem;
+    }
+
+    .video-box iframe {
+        height: 220px;
+    }
+}
